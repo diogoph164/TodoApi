@@ -1,0 +1,2 @@
+- Aprendendo o uso da implementação das api.
+- Get,Push,put e del. 
